@@ -1,0 +1,19 @@
+ Essay: Preparedness and Response to Public Health Crises
+Public health crises such as pandemics and epidemics pose significant threats to global stability, requiring swift and coordinated responses. Preparedness begins with robust surveillance systems, early warning mechanisms, and investment in healthcare infrastructure. Governments must collaborate with international bodies like the WHO to share data and resources.
+Effective response hinges on clear communication, rapid testing, contact tracing, and equitable access to medical care. Public trust is vital—transparent policies and community engagement help combat misinformation. The COVID-19 pandemic highlighted the importance of digital tools, vaccine development, and resilient supply chains.
+Ultimately, preparedness is not a one-time effort but a continuous process. By learning from past outbreaks and investing in science, societies can build adaptive systems that protect lives and minimize disruption.
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My first HTML document</title>
+</head>
+<body>
+    <p>Hello world!</p>
+
+    <!-- Embed Google India -->
+    <iframe src="https://www.google.co.in/" width="100%" height="500px" title="Google India"></iframe>
+
+    <!-- Required script for evaluation -->
+    <script src='style.js'></script>
+</body>
+</html>
